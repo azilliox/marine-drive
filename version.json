@@ -1,6 +1,7 @@
 {
-  "version": "1.1.0",
-  "notes": "",
-  "sha256": "",
-  "url": ""
+  "version": "1.2.1",
+  "notes": "Comptes Google en nombre libre avec catégories, fichiers partagés visibles comme les tiens, bouton Actualiser.",
+  "sha256": "1a475727c5d11b6845ea451d48aaa652cf763f6f136679b8e492a73bf9ddd70b",
+  "url": "https://github.com/azilliox/marine-drive/releases/download/v1.2.1/Marine-Drive-Installation-1.2.1.exe",
+  "sig": "5bav5I8/sEeLAu2nCJdJW1A4NRC6bwtS/8wC56bIccJMUE0aq/LYIKVM8b1sSOB87p95JyRR+jnSCUs/R+ueDg=="
 }
