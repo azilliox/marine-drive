@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "notes": "Message clair quand on essaie de supprimer un fichier partagé dont on n'est pas propriétaire.",
-  "sha256": "66c6e797ee5b8d90fce727dfa5d3bb7543ae013b892af65ab065b1d9ab283554",
-  "url": "https://github.com/azilliox/marine-drive/releases/download/v1.2.2/Marine-Drive-Installation-1.2.2.exe",
-  "sig": "hXPypUzj5wNYdu3rTqrlhT7eJhEMEuvIVL51vHvFwMTxy2RltlC3uYayjxJC5YWD9xCswmheLEYbDNwVcaNzAg=="
+  "version": "1.2.3",
+  "notes": "Les dossiers sauvegardés depuis un ordinateur apparaissent avec le reste du drive.",
+  "sha256": "d332df26988873ab9b2b1c55af548bde8f01b7fa1985675674792423c1854477",
+  "url": "https://github.com/azilliox/marine-drive/releases/download/v1.2.3/Marine-Drive-Installation-1.2.3.exe",
+  "sig": "2boNTrCMmnqFPGhZJ5933Rl3hbhFlZ+Vz4JShhIZGlzojxz2mUizHH3/4Oc7GqjfWkpCjivzOH+1xe8muNojCA=="
 }
