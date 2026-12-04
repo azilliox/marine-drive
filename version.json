@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "notes": "Les dossiers sauvegardés depuis un ordinateur apparaissent avec le reste du drive.",
-  "sha256": "d332df26988873ab9b2b1c55af548bde8f01b7fa1985675674792423c1854477",
-  "url": "https://github.com/azilliox/marine-drive/releases/download/v1.2.3/Marine-Drive-Installation-1.2.3.exe",
-  "sig": "2boNTrCMmnqFPGhZJ5933Rl3hbhFlZ+Vz4JShhIZGlzojxz2mUizHH3/4Oc7GqjfWkpCjivzOH+1xe8muNojCA=="
+  "version": "1.2.4",
+  "notes": "Un dossier trouvé par la recherche s'ouvre directement. Sécurité renforcée pour les copies sur l'ordinateur.",
+  "sha256": "c435ddf942b27f4ea1c9820c2dd1ffe8cedfbf3fc2ae8cd282c3badbc5cfc536",
+  "url": "https://github.com/azilliox/marine-drive/releases/download/v1.2.4/Marine-Drive-Installation-1.2.4.exe",
+  "sig": "PgQ/+QcoM6iOqFX9xF3xC7/BT724uk4gVN453r3wyKgCnVWRyI3D26AFJBg2/jKowKRrEWKY8KyqodWim/+BDQ=="
 }
